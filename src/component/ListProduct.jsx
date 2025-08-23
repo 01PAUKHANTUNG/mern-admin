@@ -1,7 +1,7 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
-import { backendUrl } from '../../../../full stact  3/admin/src/App'
-import { currency } from '../App'
+
+import { backendUrl, currency } from '../App'
 
 const ListProduct = ({token}) => {
   const [data, setData] = useState([])
