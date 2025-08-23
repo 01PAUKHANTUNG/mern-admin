@@ -2,8 +2,9 @@ import React, { useState } from 'react'
 import ListProduct from './ListProduct'
 import upload from '../assets/upload.png'
 import axios from 'axios'
-import { backendUrl } from '../../../../full stact  3/admin/src/App'
+
 import { toast } from 'react-toastify'
+import { backendUrl } from '../App'
 
 
 const AddProduct = ({token}) => {
